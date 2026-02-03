@@ -1,5 +1,7 @@
 # Halo2 博客 HTML文章 批量转 Astro Markdown 文章Python脚本分享
 
+[**📝 我的网站**](https://www.kyresn114.top/)
+
 如果你正准备从 Halo2 迁移到 Astro 框架（例如Fuwari博客），或者手中有一堆 HTML 格式的文章需要处理，手动转换 MarkDown并添加Frontmatter 简直是噩梦。
 
 我用 Gemini 编写并优化了一个 **Python 通用转换脚本**。它能自动提取标题、生成描述、配置 Astro 标准的 Frontmatter 字段，并完成 HTML 到 Markdown 的转换。
